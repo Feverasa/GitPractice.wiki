@@ -1,4 +1,4 @@
-403  git init
+  403  git init
   404  pwd
   405  git add file1.txt
   406  git commit -m 'add1'
@@ -69,3 +69,23 @@
   471  git log
   472  git log --pretty=oneline
   473  history
+  474  git checkout dev
+  475  git add text3.txt
+  476  git commit -m 'rebase modify1'
+  477  git log
+  478  git add text3.txt
+  479  git commit -m 'rebase modify2'
+  480  git log
+  481  git rebase -i master
+  482  git checkout master
+  483  git reset --merge
+  484  git checkout master
+  485  git merge dev
+  486  git log
+  487  git branch
+  488  git log
+  489  git add text3.txt
+  490  git commit -m 'rebase modify3'
+  491  git log
+  492  git history
+  493  hisotyr
