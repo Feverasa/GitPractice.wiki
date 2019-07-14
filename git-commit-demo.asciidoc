@@ -1,0 +1,71 @@
+403  git init
+  404  pwd
+  405  git add file1.txt
+  406  git commit -m 'add1'
+  407  git tag
+  408  git log
+  409  git add file1.txt
+  410  git commit -m 'add two'
+  411  git log
+  412  git log --pretty=oneline
+  413  cat file1.txt
+  414  git add file1.txt
+  415  git commit -m file1.txt
+  416  git log
+  417  git log --pretty=oneline
+  418  git add file1.txt
+  419  git commit -m 'three log'
+  420  fit log
+  421  git log
+  422  git reset -hard head^
+  423  git reset --hard head^
+  424  git log
+  425  cat file1.txt
+  426  git relog
+  427  git reflog
+  428  git log --pretty=oneline
+  429  git reset --hard  cc7
+  430  git reset --hard  cc795c
+  431  git log
+  432  git reflog
+  433  git log --pretty=oneline
+  434  history
+  435  git add -A
+  436  git commit -m 'add all modify'
+  437  git log
+  438  git log --retty=oneline
+  439  history
+  440  git log --pretty=oneline
+  441  history
+  442  git add -A
+  443  git checkout -- file1.txt
+  444  git status
+  445  git checkout -- file1.txt
+  446  cat file1.txt
+  447  git checkout -- file1.txt
+  448  cat file1.txt
+  449  git branch
+  450  git checkout -b dev
+  451  git branch
+  452  ls
+  453  git add text2.txt
+  454  git commit -m 'modify text2'
+  455  ls
+  456  git log --pretty=oneline
+  457  git checkout master
+  458  git checkout dev
+  459  ls
+  460  git add text2.txt
+  461  git commit -m 'dev modify2'
+  462  git checkout master
+  463  git log
+  464  git branch
+  465  git merge --squash dev
+  466  gitstatus
+  467  git status
+  468  git log
+  469  git status
+  470  git commit -m 'use square type commit and merge'
+  471  git log
+  472  git log --pretty=oneline
+  473  history
